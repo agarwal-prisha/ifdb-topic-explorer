@@ -1,0 +1,30 @@
+{
+  "LDA": {
+    "0": "Technical and Gameplay Experience",
+    "1": "Storytelling and Character Development",
+    "2": "Fantasy and World Exploration",
+    "3": "Short Stories and Life Experiences",
+    "4": "Puzzles and Exploration",
+    "5": "Text-based World Building",
+    "6": "Protagonist and Player Experience",
+    "7": "Crew and Character Interactions",
+    "8": "Commands and Object Interaction",
+    "9": "Narrative and Player Choices",
+    "10": "School and Social Experiences",
+    "11": "Artistic and Technical Design"
+  },
+  "LSA": {
+    "0": "Storytelling and Gameplay",
+    "1": "Technical and Artistic Design",
+    "2": "Puzzle Solving and Exploration",
+    "3": "Short Interactive Stories",
+    "4": "Interactive Stories and Horror",
+    "5": "Mystery and Character Development",
+    "6": "Horror and Interactive Fiction",
+    "7": "AI and Parser Mechanics",
+    "8": "Supernatural Themes and Wordplay",
+    "9": "School Life and Relationships",
+    "10": "School and Vampire Themes",
+    "11": "Character Choices and Interaction"
+  }
+}
